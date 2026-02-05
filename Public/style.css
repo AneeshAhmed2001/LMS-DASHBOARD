@@ -1,0 +1,174 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #282828;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  width: 100%;
+  white-space: normal;
+  overflow: visible;
+}
+.card {
+  background: rgb(248, 246, 246);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.progress-container {
+  width: 100%;
+  background: #dddddd;
+  height: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#complianceBar{
+  height: 100%;
+  width:0%;
+  background: orange;
+  transition: width 0.4s ease;
+}
+
+#progressBar {
+  height: 100%;
+  background: #008000;
+  width: 20%;
+  transition: width 0.5s ease;
+}
+
+.completed {
+  color: green;
+}
+
+.in-progress {
+  color: rgb(222, 148, 87);
+}
+
+.not-started {
+  color: red;
+}
+
+#completeBtn {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#completeBtn:hover {
+  background-color: #084298;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+ 
+/* ===============================
+   Card base styling
+================================ */
+.card {
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 16px;
+}
+ 
+/* ===============================
+   Soft border colors
+================================ */
+.border-primary {
+  border-color: #0d6efd !important;
+}
+.border-success {
+  border-color: #198754 !important;
+}
+.border-warning {
+  border-color: #ffc107 !important;
+}
+.border-info {
+  border-color: #a3d5df !important;
+}
+ 
+.border-4 {
+  border-width: 3px !important;
+}
+ 
+/* ===============================
+   Subtle background tints
+================================ */
+.card.border-primary {
+  background: #b2c3e0;
+}
+ 
+.card.border-success {
+  background: #98e8c1;
+}
+ 
+.card.border-warning {
+  background: #e8eb9d;
+}
+ 
+.card.border-info {
+  background: #9adbdc;
+}
+ 
+/* ===============================
+   Progress bar styling
+================================ */
+.progress {
+  height: 12px;
+  border-radius: 10px;
+  background-color: #e9ecef;
+}
+ 
+.progress-bar {
+  border-radius: 10px;
+}
+ 
+/* ===============================
+   Policy button
+================================ */
+.card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+ 
+
+ .policy-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #0d6efd;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+ 
+.policy-btn:hover {
+  background: #084298;
+}
+
+.Courses-body 
+{
+  max-height: 260px;
+  overflow-y: auto;
+  flex-grow: 1;
+  padding-top:6px;
+  padding-bottom:6px;
+}
+
+.dashboard-title{
+  text-shadow: none
+}
